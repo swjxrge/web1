@@ -1,0 +1,14 @@
+What is one key difference you noticed between float layout and Flexbox?
+flexbox is so much easier for me since I don't have to size it multiple times to get the right size.
+
+Which layout method (float or Flexbox) felt easier to use, and why?
+Flexbox felt easier 100% because of how faster it was for me.
+
+How did using the box model (margin, padding, border) affect your layout?
+It helped me read my page better having borders around the text and made it more comfortable to read.
+
+What was one challenge you faced when building your layout?
+I keep misspelling things from time to time from typing fast so it 
+
+What is one thing you feel more confident doing after this lesson?
+I feel more comfortable using CSS now that I learned Flex

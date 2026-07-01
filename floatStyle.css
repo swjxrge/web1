@@ -1,0 +1,57 @@
+body{
+    margin: 0;
+}
+
+header{
+    background-color:rgb(18, 16, 16);
+    padding: 30px;
+    text-align: center;
+    font-size: 35px;
+    color:white;
+}
+
+section:after{
+    content: "";
+    display: table;
+    clear: both;
+}
+
+nav{
+    float: left;
+    width: 26%;
+    height: 832px;
+    background:rgb(51, 45, 45);
+    padding: 18px;
+}
+
+nav ul{
+    list-style-type: none;
+    padding: 0;
+}
+
+article{
+    float: left;
+    padding:18px;
+    width: 69%;
+    background-color:rgb(47, 39, 39);    
+    height: 1,200px;
+}
+
+footer{
+    background-color:rgb(38, 6, 6);
+    padding: 10px;
+    text-align: center;
+    color:white;
+}
+
+
+
+
+@media (max-width: 600px) {
+    nav, article {
+        width: 100%;
+        height: auto;
+    }
+}
+
+ 
